@@ -6,7 +6,7 @@ A modern and responsive restaurant website built using **HTML, CSS, Bootstrap, a
 This project showcases a clean UI design, interactive elements, and real-world front-end development practices.
 
 ## 🚀 Live Demo
-  https://rahmahafzz.github.io/Restaurant-web/
+  project is live at https://rahmahafzz.github.io/Restaurant-web/
 
 ---
 
